@@ -5,3 +5,11 @@
 .DS_Store
 /.idea/
 /.vscode/
+
+# Gortex code-intelligence output (machine-local; `gortex init` regenerates it)
+.claude/skills/generated/
+.agents/skills/gortex-*/
+.github/skills/gortex-*/
+.opencode/skills/gortex-*/
+/opencode.json
+/AGENTS.md
