@@ -27,7 +27,8 @@ make fix       # auto-fix style
 
 ## Workflow
 
-- Branch from `main`; open a PR with at least one label set and `Closes #<issue>`.
+- Branch from `main` (or from your fork's `main` if you lack push access);
+  open a PR with at least one label set and `Closes #<issue>`.
 - The implementation plans in `docs/plans/` are the task source of truth.
 
 ## License
